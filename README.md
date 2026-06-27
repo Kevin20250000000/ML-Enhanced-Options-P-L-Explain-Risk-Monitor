@@ -6,6 +6,13 @@ The platform integrates **Black-Scholes Greeks**, **Gradient Boosting**, **SHAP 
 
 ---
 
+## Validation Dashboard 
+
+
+*<img width="3697" height="4424" alt="xgb_greeks_model_validation_light" src="https://github.com/user-attachments/assets/abe6d708-ec1a-40a5-8439-d0910bdd1fc8" />*
+
+---
+
 # Project Highlights
 
 ✔ Black-Scholes Greeks Engine
@@ -302,33 +309,57 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 
 # Screenshots
 
-## Validation Dashboard
 
-*(Add screenshot here)*
+## Actual vs Predicted P&L 
 
----
 
-## SHAP Feature Importance
-
-*(Add screenshot here)*
+*<img width="1069" height="885" alt="01_ActualVsPredicted" src="https://github.com/user-attachments/assets/ec71f29e-767c-49a9-9564-7335d930a54b" />*
 
 ---
 
-## P&L Attribution
+## Residual Distribution & Anomalies 
 
-*(Add screenshot here)*
+*<img width="1065" height="885" alt="02_ResidualDistribution" src="https://github.com/user-attachments/assets/2b490021-3d58-4279-81e6-a5df02b18032" />*
+
+---
+
+## GBDT Feature Importance 
+
+
+*<img width="1100" height="885" alt="03_GBDT_FeatureImportance" src="https://github.com/user-attachments/assets/6a6dd1db-acdd-462f-843d-4db3a8d636a0" />*
+
+---
+
+## Unexplained P&L Timeline 
+
+
+*<img width="2364" height="885" alt="07_UnexplainedPnL_Timeline" src="https://github.com/user-attachments/assets/0f531db7-4041-47ef-b68c-239dd66327f6" />*
+
+
+---
+
+## Mean SHAP P&L Attribution 
+
+
+*<img width="1078" height="894" alt="04_SHAP_PnL_Attribution" src="https://github.com/user-attachments/assets/4a395179-b8ee-4416-8ac2-c28b23421031" />*
+
+---
+
+## P&L Distribution by Vol Regime 
+
+*<img width="1078" height="895" alt="09_PnL_Distribution_VolRegime" src="https://github.com/user-attachments/assets/20101d5e-89b2-4b22-83d4-1e5001b81edc" />*
 
 ---
 
 ## Benchmark Comparison
 
-*(Add screenshot here)*
+*<img width="985" height="894" alt="06_Benchmark_Table" src="https://github.com/user-attachments/assets/3bd9e621-7f9e-4f8d-8674-2b8c04d19ce0" />*
 
 ---
 
 ## Drift Detection
 
-*(Add screenshot here)*
+**
 
 ---
 
@@ -370,12 +401,3 @@ This project demonstrates practical experience in
 
 ---
 
-# Author
-
-**Kevin Kuang**
-
-MBA (STEM)
-
-Quantitative Risk Management
-
-Python | Machine Learning | Derivatives | Market Risk | Model Validation

@@ -357,9 +357,15 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 
 ---
 
-## Drift Detection
+## SHAP Vanna Effect vs dS x dVol 
 
-**
+*<img width="1020" height="895" alt="10_SHAP_Vanna_Effect" src="https://github.com/user-attachments/assets/97336da5-b3b8-414d-b9f7-0bb1b8600f6e" />*
+
+---
+
+## Regime Drift Detection 
+
+*<img width="564" height="885" alt="08_RegimeDrift_Detection" src="https://github.com/user-attachments/assets/b438834f-7e50-4795-828c-08aad0695b85" />*
 
 ---
 

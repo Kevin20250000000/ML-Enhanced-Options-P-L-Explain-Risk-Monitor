@@ -365,7 +365,7 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 
 ## Regime Drift Detection 
 
-*<img width="564" height="885" alt="08_RegimeDrift_Detection" src="https://github.com/user-attachments/assets/b438834f-7e50-4795-828c-08aad0695b85" />*
+*<img width="564" height="885" alt="08_RegimeDrift_Detection" src="https://github.com/user-attachments/assets/3a84bf77-c1ef-45cc-bf59-ee00c217f279" />*
 
 ---
 

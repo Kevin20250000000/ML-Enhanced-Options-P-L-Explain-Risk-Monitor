@@ -1,8 +1,8 @@
-# Machine Learning Derivatives Risk Analytics Engine
+# Machine Learning Derivatives Risk Analytics Engine 
 
-A quantitative derivatives risk analytics platform that combines classical option pricing theory with machine learning to improve portfolio P&L approximation, explainability, model validation, and risk monitoring.
+A machine learning derivatives risk analytics engine that combines classical option pricing theory with machine learning to improve portfolio P&L approximation, explainability, model validation, and risk monitoring.
 
-The platform integrates **Black-Scholes Greeks**, **Gradient Boosting**, **SHAP Explainability**, **Model Validation**, **Regime Drift Detection**, **Anomaly Detection**, and **SR 11-7 Model Governance** into a unified derivatives risk analytics framework.
+The engine integrates **Black-Scholes Greeks**, **Gradient Boosting**, **SHAP Explainability**, **Model Validation**, **Regime Drift Detection**, **Anomaly Detection**, and **SR 11-7 Model Governance** into a unified derivatives risk analytics framework.
 
 ---
 

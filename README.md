@@ -314,7 +314,10 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 ## Actual vs Predicted P&L
 
 
-*<img width="1276" height="1145" alt="1_actual_vs_predicted" src="https://github.com/user-attachments/assets/cab360c4-15ce-4735-81bb-afeab242e90f" />*
+*<img width="1276" height="1145" alt="1_actual_vs_predicted" src="https://github.com/user-attachments/assets/cab360c4-15ce-4735-81bb-afeab242e90f" />* 
+
+<img width="1276" height="1145" alt="1_actual_vs_predicted" src="https://github.com/user-attachments/assets/6114f982-9d2d-438b-98fb-e699d6ec46f9" /> 
+
 
 
 

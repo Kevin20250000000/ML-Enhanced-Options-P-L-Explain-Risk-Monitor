@@ -318,20 +318,17 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 
 
 
----
-
 ## Residual Distribution & Anomalies 
 
 *<img width="1272" height="1006" alt="2_residual_distribution" src="https://github.com/user-attachments/assets/92743342-4f62-4516-8b91-210de21ba6d0" />*
 
----
 
 ## Shap Feature Importance 
 
 
 *<img width="1288" height="1145" alt="3_shap_feature_importance" src="https://github.com/user-attachments/assets/b80bdc10-07cd-44e0-9cdd-895003f744d2" />*
 
----
+
 
 ## Shap Bucket Attribution
 
@@ -341,26 +338,24 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 
 
 
----
-
 ## Benchmark Table 
 
 
 *<img width="1570" height="659" alt="5_benchmark_table" src="https://github.com/user-attachments/assets/bde9d047-df31-4990-9913-0b77bb787d76" />*
 
----
+
 
 ## Drift Report 
 
 *<img width="1012" height="785" alt="6_drift_report" src="https://github.com/user-attachments/assets/31e6c698-35b4-49a9-b3b1-2abaa1fa66a7" />* 
 
----
+
 
 ## Anomaly Timeline 
 
 *<img width="2127" height="868" alt="7_anomaly_timeline" src="https://github.com/user-attachments/assets/fdb56e62-5f05-4fc3-b2a1-5d8fa2cfd7aa" />*
 
----
+
 
 ## SR11-7 Summary
 
@@ -368,9 +363,7 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 
 ---
 
-## Regime Drift Detection 
 
-*<img width="564" height="885" alt="08_RegimeDrift_Detection" src="https://github.com/user-attachments/assets/3a84bf77-c1ef-45cc-bf59-ee00c217f279" />*
 
 ---
 

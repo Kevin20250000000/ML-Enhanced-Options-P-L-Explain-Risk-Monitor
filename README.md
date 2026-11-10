@@ -1,4 +1,4 @@
-# Derivatives Pricing & Volatility Surface Risk Monitor
+# Derivatives Pricing & Volatility Surface Risk Monitor 
 
 A quantitative derivatives risk analytics engine integrating Black-Scholes option pricing with gradient-boosted decision trees (GBDT) and Taylor residual learning to enhance portfolio P&L approximation, explainability, model validation, and risk monitoring.
 

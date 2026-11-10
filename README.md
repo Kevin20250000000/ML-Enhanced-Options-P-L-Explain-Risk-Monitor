@@ -1,12 +1,8 @@
-# Derivatives Pricing & Volatility Surface Risk Monitor 
+# Derivatives Pricing & Volatility Surface Risk Monitor
 
+A quantitative derivatives risk analytics engine integrating Black-Scholes option pricing with gradient-boosted decision trees (GBDT) and Taylor residual learning to enhance portfolio P&L approximation, explainability, model validation, and risk monitoring.
 
-
-A derivatives risk analytics engine that combines classical option pricing theory with machine learning to improve portfolio P&L approximation, explainability, model validation, and risk monitoring.
-
-The engine integrates **Black-Scholes Greeks**, **Gradient Boosting**, **SHAP Explainability**, **Model Validation**, **Regime Drift Detection**, **Anomaly Detection**, and **SR 11-7 Model Governance** into a unified derivatives risk analytics framework.
-
----
+The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling**, **Taylor Expansion Benchmarking**, **SHAP-Based Risk Attribution**, **Stress Testing**, **Three-Layer Drift Detection (KS/PSI/Regime)**, **P&L Anomaly Detection**, and **SR 11-7-Aligned Model Documentation**. 
 
 ## Validation Dashboard 
 
@@ -15,33 +11,31 @@ The engine integrates **Black-Scholes Greeks**, **Gradient Boosting**, **SHAP Ex
 
 ---
 
-# Project Highlights
+# Project Highlights 
 
-✔ Black-Scholes Greeks Engine
+✔ Black-Scholes Pricing & Greeks Engine
+
+✔ GBDT-Based P&L Proxy & Residual Learning
 
 ✔ Nonlinear P&L Approximation
 
-✔ Machine Learning Risk Model
+✔ SHAP Explainability & Greeks-Based Risk Attribution
 
-✔ SHAP Explainable AI
+✔ Taylor Expansion & Tail RMSE Benchmarking
 
-✔ Greeks-Based P&L Attribution
+✔ Fat-Tailed Market Simulation & Stress Scenarios
 
-✔ Taylor Expansion Benchmark
-
-✔ Residual Learning
-
-✔ Unexplained P&L Detection
+✔ Unexplained P&L & Anomaly Detection
 
 ✔ Volatility Regime Analysis
 
-✔ PSI Drift Detection
+✔ Three-Layer Drift Monitoring (Feature KS, Prediction PSI, Regime KS)
+ 
+✔ Out-of-Sample Model Validation
 
-✔ KS Stability Testing
+✔ Model Risk Validation Dashboard
 
-✔ Model Validation Dashboard
-
-✔ SR 11-7 Documentation
+✔ SR 11-7-Aligned Model Documentation 
 
 ---
 

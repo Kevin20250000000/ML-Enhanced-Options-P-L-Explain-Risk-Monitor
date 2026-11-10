@@ -311,56 +311,60 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 # Screenshots
 
 
-## Actual vs Predicted P&L 
+## Actual vs Predicted P&L
 
 
-*<img width="1069" height="885" alt="01_ActualVsPredicted" src="https://github.com/user-attachments/assets/ec71f29e-767c-49a9-9564-7335d930a54b" />*
+*<img width="1276" height="1145" alt="1_actual_vs_predicted" src="https://github.com/user-attachments/assets/cab360c4-15ce-4735-81bb-afeab242e90f" />*
+
+
 
 ---
 
 ## Residual Distribution & Anomalies 
 
-*<img width="1065" height="885" alt="02_ResidualDistribution" src="https://github.com/user-attachments/assets/2b490021-3d58-4279-81e6-a5df02b18032" />*
+*<img width="1272" height="1006" alt="2_residual_distribution" src="https://github.com/user-attachments/assets/92743342-4f62-4516-8b91-210de21ba6d0" />*
 
 ---
 
-## GBDT Feature Importance 
+## Shap Feature Importance 
 
 
-*<img width="1100" height="885" alt="03_GBDT_FeatureImportance" src="https://github.com/user-attachments/assets/6a6dd1db-acdd-462f-843d-4db3a8d636a0" />*
-
----
-
-## Unexplained P&L Timeline 
-
-
-*<img width="2364" height="885" alt="07_UnexplainedPnL_Timeline" src="https://github.com/user-attachments/assets/0f531db7-4041-47ef-b68c-239dd66327f6" />*
-
+*<img width="1288" height="1145" alt="3_shap_feature_importance" src="https://github.com/user-attachments/assets/b80bdc10-07cd-44e0-9cdd-895003f744d2" />*
 
 ---
 
-## Mean SHAP P&L Attribution 
+## Shap Bucket Attribution
 
 
-*<img width="1078" height="894" alt="04_SHAP_PnL_Attribution" src="https://github.com/user-attachments/assets/4a395179-b8ee-4416-8ac2-c28b23421031" />*
+*<img width="1302" height="1006" alt="4_shap_bucket_attribution" src="https://github.com/user-attachments/assets/0edd9963-e2f7-47f8-989c-cdc36aa0241e" />* 
+
+
+
 
 ---
 
-## P&L Distribution by Vol Regime 
+## Benchmark Table 
 
-*<img width="1078" height="895" alt="09_PnL_Distribution_VolRegime" src="https://github.com/user-attachments/assets/20101d5e-89b2-4b22-83d4-1e5001b81edc" />*
 
----
-
-## Benchmark Comparison
-
-*<img width="985" height="894" alt="06_Benchmark_Table" src="https://github.com/user-attachments/assets/3bd9e621-7f9e-4f8d-8674-2b8c04d19ce0" />*
+*<img width="1570" height="659" alt="5_benchmark_table" src="https://github.com/user-attachments/assets/bde9d047-df31-4990-9913-0b77bb787d76" />*
 
 ---
 
-## SHAP Vanna Effect vs dS x dVol 
+## Drift Report 
 
-*<img width="1020" height="895" alt="10_SHAP_Vanna_Effect" src="https://github.com/user-attachments/assets/97336da5-b3b8-414d-b9f7-0bb1b8600f6e" />*
+*<img width="1012" height="785" alt="6_drift_report" src="https://github.com/user-attachments/assets/31e6c698-35b4-49a9-b3b1-2abaa1fa66a7" />* 
+
+---
+
+## Anomaly Timeline 
+
+*<img width="2127" height="868" alt="7_anomaly_timeline" src="https://github.com/user-attachments/assets/fdb56e62-5f05-4fc3-b2a1-5d8fa2cfd7aa" />*
+
+---
+
+## SR11-7 Summary
+
+*<img width="1012" height="924" alt="8_sr117_summary" src="https://github.com/user-attachments/assets/8f267748-f236-4ef9-a536-38fa32952f7e" />*
 
 ---
 

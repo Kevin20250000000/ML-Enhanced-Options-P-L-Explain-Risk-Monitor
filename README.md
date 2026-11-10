@@ -36,7 +36,6 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 
 ✔ SR 11-7-Aligned Model Documentation 
 
-*<img width="3697" height="4424" alt="xgb_greeks_model_validation_light" src="https://github.com/user-attachments/assets/abe6d708-ec1a-40a5-8439-d0910bdd1fc8" />*
 
 ---
 
@@ -311,29 +310,29 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 # Screenshots
 
 
-## Actual vs Predicted P&L
+### Actual vs Predicted P&L
 
 
 *<img width="1276" height="1145" alt="1_actual_vs_predicted" src="https://github.com/user-attachments/assets/cab360c4-15ce-4735-81bb-afeab242e90f" />* 
 
-<img width="1276" height="1145" alt="1_actual_vs_predicted" src="https://github.com/user-attachments/assets/6114f982-9d2d-438b-98fb-e699d6ec46f9" /> 
 
 
 
 
-## Residual Distribution & Anomalies 
+
+### Residual Distribution & Anomalies 
 
 *<img width="1272" height="1006" alt="2_residual_distribution" src="https://github.com/user-attachments/assets/92743342-4f62-4516-8b91-210de21ba6d0" />*
 
 
-## Shap Feature Importance 
+### Shap Feature Importance 
 
 
 *<img width="1288" height="1145" alt="3_shap_feature_importance" src="https://github.com/user-attachments/assets/b80bdc10-07cd-44e0-9cdd-895003f744d2" />*
 
 
 
-## Shap Bucket Attribution
+### Shap Bucket Attribution
 
 
 *<img width="1302" height="1006" alt="4_shap_bucket_attribution" src="https://github.com/user-attachments/assets/0edd9963-e2f7-47f8-989c-cdc36aa0241e" />* 
@@ -341,26 +340,26 @@ Machine-Learning-Derivatives-Risk-Analytics-Engine/
 
 
 
-## Benchmark Table 
+### Benchmark Table 
 
 
 *<img width="1570" height="659" alt="5_benchmark_table" src="https://github.com/user-attachments/assets/bde9d047-df31-4990-9913-0b77bb787d76" />*
 
 
 
-## Drift Report 
+### Drift Report 
 
 *<img width="1012" height="785" alt="6_drift_report" src="https://github.com/user-attachments/assets/31e6c698-35b4-49a9-b3b1-2abaa1fa66a7" />* 
 
 
 
-## Anomaly Timeline 
+### Anomaly Timeline 
 
 *<img width="2127" height="868" alt="7_anomaly_timeline" src="https://github.com/user-attachments/assets/fdb56e62-5f05-4fc3-b2a1-5d8fa2cfd7aa" />*
 
 
 
-## SR11-7 Summary
+### SR11-7 Summary
 
 *<img width="1012" height="924" alt="8_sr117_summary" src="https://github.com/user-attachments/assets/8f267748-f236-4ef9-a536-38fa32952f7e" />*
 

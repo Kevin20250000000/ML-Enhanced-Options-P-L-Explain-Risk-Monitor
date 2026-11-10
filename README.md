@@ -10,7 +10,7 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 
 
 
-# Project Highlights 
+## Project Highlights 
 
 ✔ Black-Scholes Pricing & Greeks Engine
 

@@ -7,9 +7,8 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 ## Validation Dashboard 
 
 
-*<img width="3697" height="4424" alt="xgb_greeks_model_validation_light" src="https://github.com/user-attachments/assets/abe6d708-ec1a-40a5-8439-d0910bdd1fc8" />*
 
----
+
 
 # Project Highlights 
 
@@ -36,6 +35,12 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 ✔ Model Risk Validation Dashboard
 
 ✔ SR 11-7-Aligned Model Documentation 
+
+*<img width="3697" height="4424" alt="xgb_greeks_model_validation_light" src="https://github.com/user-attachments/assets/abe6d708-ec1a-40a5-8439-d0910bdd1fc8" />*
+
+---
+
+
 
 ---
 

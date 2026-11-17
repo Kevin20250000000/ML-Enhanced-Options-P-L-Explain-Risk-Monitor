@@ -35,267 +35,135 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 
 ---
 
-# System Architecture
+# System Architecture 
 
-```
-Market Scenarios
+Market Scenarios (Student-t moves + Stress Shocks)
         │
         ▼
-Portfolio Simulation
+Options Portfolio Simulation
         │
-        ▼
-Black-Scholes Greeks
-        │
-        ▼
+        ├─────────────────────────┐
+        ▼                         ▼
+Full Revaluation            Black-Scholes Greeks
+(Actual P&L)                (incl. Vanna, Volga, Charm, Speed)
+        │                         │
+        │                         ▼
+        │                 Taylor Expansion (2nd order)
+        │                         │
+        └────────────┬────────────┘
+                     ▼
 Feature Engineering
 ──────────────────────────────
 Greeks
 Market Variables
-Taylor Signals
-Residual Signals
+Taylor Attribution Terms
+Higher-Order & Cross Terms
 ──────────────────────────────
+                     │
+                     ▼
+XGBoost Residual Model
+(target = Actual P&L − Taylor P&L)
+                     │
+                     ▼
+Final Prediction = Taylor + XGBoost Correction
+                     │
+        ┌────────────┴────────────┐
+        ▼                         ▼
+P&L Prediction             SHAP Risk-Bucket Attribution
         │
         ▼
-Machine Learning Model
-(HistGradientBoosting)
-
-        │
-        ├──────────────┐
-        ▼              ▼
-P&L Prediction     SHAP Attribution
-
-        │
-        ▼
-Model Validation
+Model Validation (Out-of-Sample)
 ──────────────────────────────
-Benchmark Comparison
+Benchmark vs. Taylor (Full & Tail)
 Residual Analysis
-Anomaly Detection
+3σ Unexplained P&L Flagging
 ──────────────────────────────
-
         │
         ▼
 Risk Monitoring
 ──────────────────────────────
-PSI Drift Detection
-KS Stability Test
-Volatility Regimes
+Feature KS Drift
+Prediction PSI
+Volatility-Regime KS
 ──────────────────────────────
-
         │
         ▼
-Validation Dashboard
-SR 11-7 Documentation
+Validation Charts
+SR 11-7 Documentation 
+
 ```
 
 ---
 
-# Core Components
+#  Core Components 
 
-## Option Pricing
+### Option Pricing
+- Black-Scholes pricing for European calls and puts
+- First-order Greeks: Delta, Vega, Theta, Rho
+- Higher-order Greeks: Gamma, Vanna, Volga, Charm, Speed
 
-- Black-Scholes Model
-- Full Greeks Calculation
-- Delta
-- Gamma
-- Vega
-- Theta
-- Rho
-- Vanna
-- Volga
-- Charm
+### Feature Engineering
+Combines Greeks exposures, market moves, Taylor attribution terms, and higher-order / cross terms (e.g. dS², dS·dVol, dS³) as model inputs.
 
----
+### Machine Learning
+XGBoost residual model built on top of a second-order Taylor expansion:
+- Target = Actual P&L (full revaluation) − Taylor P&L
+- Final prediction = Taylor P&L + XGBoost correction
+- Captures nonlinear effects the Taylor expansion misses, especially in tail scenarios
 
-## Feature Engineering
+### Explainable AI
+SHAP (TreeExplainer) provides:
+- Global feature importance
+- Greeks-based risk-bucket attribution (Delta, Gamma, Vega, Vanna, Volga, Theta, Rho)
 
-The model combines
+### Model Validation
+Out-of-sample benchmarking against the Taylor expansion, on the full test set and on tail scenarios (top 10% Taylor error):
+- R², RMSE, MAE, Maximum Error, Unexplained Ratio
 
-- Greeks Exposure
-- Market Moves
-- Taylor Approximation
-- Cross-Greeks
-- Nonlinear Interaction Features
+### Unexplained P&L Monitoring
+Residuals beyond ±3σ are flagged as gain or loss anomalies for review.
 
-to construct machine learning inputs for nonlinear portfolio P&L prediction.
+### Drift Monitoring
+- Feature-level Kolmogorov-Smirnov tests
+- Prediction-level Population Stability Index (PSI)
+- Volatility-regime KS tests (low / mid / high vol)
 
----
+### Visualization
+Eight validation charts saved to `charts/`:
+- Actual vs. predicted P&L
+- Residual distribution with 3σ flags
+- SHAP feature importance
+- SHAP risk-bucket attribution
+- Benchmark table (XGBoost vs. Taylor)
+- Drift detection report
+- Unexplained P&L timeline
+- SR 11-7 risk summary
 
-## Machine Learning
-
-Gradient Boosting model for nonlinear derivatives risk approximation.
-
-Features include
-
-- Higher-order Greeks Interaction
-- Residual Learning
-- Nonlinear Risk Approximation
-
----
-
-## Explainable AI
-
-Model explainability is provided using SHAP.
-
-Includes
-
-- Global Feature Importance
-- Local Feature Attribution
-- Risk Bucket Attribution
-- Marginal Contribution Analysis
+### Model Governance
+SR 11-7-style documentation covering purpose, methodology, assumptions, limitations, failure modes, and governance / escalation triggers.
 
 ---
 
-## Model Validation
-
-Performance evaluation includes
-
-- R²
-- RMSE
-- MAE
-- Maximum Error
-- Benchmark Comparison
-- Tail Scenario Evaluation
-
-Taylor Expansion serves as the benchmark model.
+## Technologies
+Python · NumPy · Pandas · SciPy · Scikit-learn · XGBoost · SHAP · Matplotlib
 
 ---
 
-## Anomaly Detection
+## Repository Structure
 
-Residual monitoring identifies
-
-- Gain Anomalies
-- Loss Anomalies
-- Unexplained P&L
-
-using statistical threshold analysis.
-
----
-
-## Drift Detection
-
-Production-style monitoring includes
-
-- Population Stability Index (PSI)
-
-- Kolmogorov-Smirnov Test
-
-- Volatility Regime Stability
-
----
-
-## Visualization
-
-Automatic validation dashboard including
-
-- Prediction vs Actual
-
-- SHAP Feature Importance
-
-- Risk Attribution
-
-- Benchmark Comparison
-
-- Residual Distribution
-
-- Drift Detection
-
-- Volatility Regime Analysis
-
----
-
-## Model Governance
-
-SR 11-7 style documentation includes
-
-- Model Purpose
-
-- Assumptions
-
-- Limitations
-
-- Failure Modes
-
-- Monitoring Controls
-
-- Validation Summary
-
----
-
-# Technologies
-
-Python
-
-NumPy
-
-Pandas
-
-SciPy
-
-Scikit-learn
-
-SHAP
-
-Matplotlib
-
----
-
-# Repository Structure
-
-```
-Machine-Learning-Derivatives-Risk-Analytics-Engine/
-
-│
-
-├── Machine Learning Derivatives Risk Analytics Engine.py
-
+ml-derivatives-risk-engine/
+├── ml_derivatives_engine.py
 ├── README.md
-
 ├── requirements.txt
-
-├── outputs/
-
-│      xgb_greeks_model_validation.png
-
-│
-
-├── reports/
-
-│      SR11-7_Model_Documentation.pdf
-
-│
-
-└── screenshots/
-
-       dashboard.png
-
-       shap_importance.png
-
-       benchmark.png
-
-       drift_detection.png
-```
-
----
-
-# Key Capabilities
-
-- Machine Learning P&L Approximation
-
-- Greeks-Based Risk Attribution
-
-- Explainable AI
-
-- Model Validation
-
-- Tail Risk Benchmarking
-
-- Volatility Regime Analysis
-
-- Statistical Drift Monitoring
-
-- Quantitative Model Governance
+└── charts/
+    ├── 01_actual_vs_predicted.png
+    ├── 02_residual_distribution.png
+    ├── 03_shap_feature_importance.png
+    ├── 04_shap_bucket_attribution.png
+    ├── 05_benchmark_table.png
+    ├── 06_drift_report.png
+    ├── 07_anomaly_timeline.png
+    └── 08_sr117_summary.png
 
 ---
 

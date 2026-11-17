@@ -35,7 +35,7 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 
 ---
 
-# System Architecture 
+## System Architecture 
 
 ```
 Market Scenarios (Student-t moves + Stress Shocks)
@@ -96,7 +96,7 @@ SR 11-7 Documentation
 
 ---
 
-#  Core Components 
+##  Core Components 
 
 ### Option Pricing
 - Black-Scholes pricing for European calls and puts
@@ -168,7 +168,7 @@ ml-derivatives-risk-engine/
 
 ---
 
-# Screenshots
+## Screenshots
 
 
 ### Actual vs Predicted P&L
@@ -230,7 +230,7 @@ ml-derivatives-risk-engine/
 
 ---
 
-# Applications
+## Applications
 
 This project demonstrates practical experience in
 
@@ -252,7 +252,7 @@ This project demonstrates practical experience in
 
 ---
 
-# Future Enhancements
+## Future Enhancements
 
 - Heston Stochastic Volatility Integration
 

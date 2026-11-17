@@ -1,8 +1,8 @@
 # Derivatives Pricing & Volatility Surface Risk Monitor 
 
-A quantitative derivatives risk analytics engine integrating Black-Scholes option pricing with gradient-boosted decision trees (GBDT) and Taylor residual learning to enhance portfolio P&L approximation, explainability, model validation, and risk monitoring.
+A quantitative derivatives risk analytics engine that combines Black-Scholes option pricing with an XGBoost residual model built on a second-order Greeks Taylor expansion, improving portfolio P&L approximation, explainability, model validation, and risk monitoring.
 
-The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling**, **Taylor Expansion Benchmarking**, **SHAP-Based Risk Attribution**, **Stress Testing**, **Three-Layer Drift Detection (KS/PSI/Regime)**, **P&L Anomaly Detection**, and **SR 11-7-Aligned Model Documentation**. 
+The framework combines Black-Scholes Pricing with Higher-Order Greeks, XGBoost Residual Learning on Taylor P&L, Taylor Expansion Benchmarking, SHAP-Based Risk Attribution, Fat-Tailed Stress Scenario Simulation, Three-Layer Drift Detection (KS/PSI/Regime), 3σ Unexplained P&L Flagging, and SR 11-7-Aligned Model Documentation. 
 
 ## Validation Dashboard 
 

@@ -37,6 +37,7 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 
 # System Architecture 
 
+```
 Market Scenarios (Student-t moves + Stress Shocks)
         │
         ▼
@@ -89,7 +90,7 @@ Volatility-Regime KS
         │
         ▼
 Validation Charts
-SR 11-7 Documentation 
+SR 11-7 Documentation
 
 ```
 

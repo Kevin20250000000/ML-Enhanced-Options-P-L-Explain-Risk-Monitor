@@ -180,8 +180,9 @@ ml-derivatives-risk-engine/
 
 ### Actual vs Predicted P&L
 
+*<img width="1063" height="832" alt="01_actual_vs_predicted" src="https://github.com/user-attachments/assets/1e7f736a-74c7-4bf5-876b-1348d28c0a82" />*
 
-*<img width="1276" height="1145" alt="1_actual_vs_predicted" src="https://github.com/user-attachments/assets/cab360c4-15ce-4735-81bb-afeab242e90f" />* 
+
 
 
 
@@ -190,46 +191,51 @@ ml-derivatives-risk-engine/
 
 ### Residual Distribution & Anomalies 
 
-*<img width="1272" height="1006" alt="2_residual_distribution" src="https://github.com/user-attachments/assets/92743342-4f62-4516-8b91-210de21ba6d0" />*
+*<img width="1059" height="832" alt="02_residual_distribution" src="https://github.com/user-attachments/assets/b8b620f0-8f49-4bf3-b599-3d3c0ce677cc" />*
 
 
 ### Shap Feature Importance 
 
+*<img width="1085" height="832" alt="03_shap_feature_importance" src="https://github.com/user-attachments/assets/eac9be2d-cfc8-4123-8303-35829139fc51" />*
 
-*<img width="1288" height="1145" alt="3_shap_feature_importance" src="https://github.com/user-attachments/assets/b80bdc10-07cd-44e0-9cdd-895003f744d2" />*
 
 
 
 ### Shap Bucket Attribution
 
 
-*<img width="1302" height="1006" alt="4_shap_bucket_attribution" src="https://github.com/user-attachments/assets/0edd9963-e2f7-47f8-989c-cdc36aa0241e" />* 
+*<img width="1085" height="832" alt="04_shap_bucket_attribution" src="https://github.com/user-attachments/assets/892f0cb2-76d8-45ee-af7c-678cdcdd3ffe" />*
+
+
 
 
 
 
 ### Benchmark Table 
 
+*<img width="1308" height="415" alt="05_benchmark_table" src="https://github.com/user-attachments/assets/cb09c20b-ba7b-401e-812d-2a23609c375a" />*
 
-*<img width="1570" height="659" alt="5_benchmark_table" src="https://github.com/user-attachments/assets/bde9d047-df31-4990-9913-0b77bb787d76" />*
+
 
 
 
 ### Drift Report 
 
-*<img width="1012" height="785" alt="6_drift_report" src="https://github.com/user-attachments/assets/31e6c698-35b4-49a9-b3b1-2abaa1fa66a7" />* 
+*<img width="611" height="346" alt="06_drift_report" src="https://github.com/user-attachments/assets/69b2223d-a14d-43f0-aac6-c2696dd7d8bc" />*
+
 
 
 
 ### Anomaly Timeline 
 
-*<img width="2127" height="868" alt="7_anomaly_timeline" src="https://github.com/user-attachments/assets/fdb56e62-5f05-4fc3-b2a1-5d8fa2cfd7aa" />*
+*<img width="1772" height="717" alt="07_anomaly_timeline" src="https://github.com/user-attachments/assets/42207eb5-3e85-4443-b377-e09c566e6919" />*
+
 
 
 
 ### SR11-7 Summary
 
-*<img width="1012" height="924" alt="8_sr117_summary" src="https://github.com/user-attachments/assets/8f267748-f236-4ef9-a536-38fa32952f7e" />*
+*<img width="611" height="600" alt="08_sr117_summary" src="https://github.com/user-attachments/assets/9786b8e4-030a-4b58-8b91-6634f87cccc4" />*
 
 ---
 

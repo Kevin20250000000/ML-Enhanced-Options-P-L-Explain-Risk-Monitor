@@ -13,12 +13,19 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 ## Project Highlights 
 
 ✔ Black-Scholes Pricing Engine with Higher-Order Greeks (Vanna, Volga, Charm, Speed)
+
 ✔ XGBoost Residual Model on Top of a Second-Order Taylor Expansion for Nonlinear P&L Approximation
+
 ✔ Out-of-Sample Benchmarking vs. Taylor Expansion (Full Sample & Tail Scenarios)
+
 ✔ SHAP Explainability & Greeks-Based Risk-Bucket Attribution
+
 ✔ Fat-Tailed Market Simulation (Student-t) with Stress Scenarios
+
 ✔ Unexplained P&L Monitoring with 3σ Residual Flagging
+
 ✔ Three-Layer Drift Monitoring (Feature KS, Prediction PSI, Volatility-Regime KS)
+
 ✔ Model Validation Charts & SR 11-7-Aligned Documentation
 
 

@@ -37,6 +37,9 @@ The framework combines **Black-Scholes Greeks**, **GBDT-Based P&L Proxy Modeling
 
 ## System Architecture 
 
+
+
+
 ```
 Market Scenarios (Student-t moves + Stress Shocks)
         │
@@ -150,6 +153,9 @@ Python · NumPy · Pandas · SciPy · Scikit-learn · XGBoost · SHAP · Matplot
 
 ---
 
+
+
+```
 ## Repository Structure
 
 ml-derivatives-risk-engine/
@@ -165,6 +171,7 @@ ml-derivatives-risk-engine/
     ├── 06_drift_report.png
     ├── 07_anomaly_timeline.png
     └── 08_sr117_summary.png
+```
 
 ---
 

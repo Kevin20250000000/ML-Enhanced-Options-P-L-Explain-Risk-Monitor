@@ -1,4 +1,5 @@
-# Derivatives Pricing & Volatility Surface Risk Monitor 
+# ML-Enhanced Options P&L Explain & Risk Monitor 
+
 
 A quantitative derivatives risk analytics engine that combines Black-Scholes option pricing with an XGBoost residual model built on a second-order Greeks Taylor expansion, improving portfolio P&L approximation, explainability, model validation, and risk monitoring.
 
